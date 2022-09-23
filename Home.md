@@ -21,5 +21,7 @@ My pick for the best 75-inch TV is the Samsung QN90B. It features a 120Hz refres
 Resources:
 
 https://www.rtings.com/tv/reviews/best/by-price/under-2000
+
 https://urbanoak.co/home/best-75-inch-tv-under-2000/
+
 https://www.cnet.com/tech/home-entertainment/best-75-inch-tv/
